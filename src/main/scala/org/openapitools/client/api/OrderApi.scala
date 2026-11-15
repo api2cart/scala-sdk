@@ -19,6 +19,7 @@ import org.openapitools.client.model.ModelResponseOrderAbandonedList
 import org.openapitools.client.model.ModelResponseOrderCount
 import org.openapitools.client.model.ModelResponseOrderFinancialStatusList
 import org.openapitools.client.model.ModelResponseOrderFulfillmentStatusList
+import org.openapitools.client.model.ModelResponseOrderInvoiceList
 import org.openapitools.client.model.ModelResponseOrderList
 import org.openapitools.client.model.ModelResponseOrderPreestimateShippingList
 import org.openapitools.client.model.ModelResponseOrderShipmentEventList
@@ -300,6 +301,44 @@ class OrderApi(baseUrl: String) {
       .withApiKey(apiKey, "x-api-key", HEADER)
       .withBody(orderInvoiceAdd)
       .withSuccessResponse[AttributeAdd200Response](200)
+      
+
+  /**
+   * Get list of invoices the store issued for orders. Only the invoices of one store are returned, also when filtered by order_ids or ids: the store given in store_id, or the default store when store_id is not given.
+   * 
+   * Expected answers:
+   *   code 200 : ModelResponseOrderInvoiceList (successful operation)
+   * 
+   * Available security schemes:
+   *   StoreKeyAuth (apiKey)
+   *   ApiKeyAuth (apiKey)
+   * 
+   * @param count This parameter sets the entity amount that has to be retrieved. Max allowed count=250
+   * @param pageCursor Used to retrieve entities via cursor-based pagination (it can't be used with any other filtering parameter)
+   * @param orderIds Retrieves invoices of the orders specified by order ids
+   * @param ids Retrieves invoices specified by ids
+   * @param storeId Retrieves invoices of the store specified by store id. The default store is taken when not specified
+   * @param createdFrom Retrieve entities from their creation date
+   * @param createdTo Retrieve entities to their creation date
+   * @param modifiedFrom Retrieve entities from their modification date
+   * @param modifiedTo Retrieve entities to their modification date
+   * @param responseFields Set this parameter to choose which entity fields to retrieve. Use comma-separated field names in curly braces, nested to match the response structure, e.g. {result{product{id,name}}}. The wildcard * returns every field at a level: {*} gives the whole response, {result{product{*}}} all product fields.
+   */
+  def orderInvoiceList(count: Option[Int] = None, pageCursor: Option[String] = None, orderIds: Option[String] = None, ids: Option[String] = None, storeId: Option[String] = None, createdFrom: Option[String] = None, createdTo: Option[String] = None, modifiedFrom: Option[String] = None, modifiedTo: Option[String] = None, responseFields: Option[String] = None)(implicit apiKey: ApiKeyValue, apiKey: ApiKeyValue): ApiRequest[ModelResponseOrderInvoiceList] =
+    ApiRequest[ModelResponseOrderInvoiceList](ApiMethods.GET, baseUrl, "/order.invoice.list.json", "application/json")
+      .withApiKey(apiKey, "x-store-key", HEADER)
+      .withApiKey(apiKey, "x-api-key", HEADER)
+      .withQueryParam("count", count)
+      .withQueryParam("page_cursor", pageCursor)
+      .withQueryParam("order_ids", orderIds)
+      .withQueryParam("ids", ids)
+      .withQueryParam("store_id", storeId)
+      .withQueryParam("created_from", createdFrom)
+      .withQueryParam("created_to", createdTo)
+      .withQueryParam("modified_from", modifiedFrom)
+      .withQueryParam("modified_to", modifiedTo)
+      .withQueryParam("response_fields", responseFields)
+      .withSuccessResponse[ModelResponseOrderInvoiceList](200)
       
 
   /**

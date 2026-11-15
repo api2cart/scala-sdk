@@ -14,6 +14,7 @@ package org.openapitools.client.model
 import org.openapitools.client.core.ApiModel
 
 case class OrderShipmentAdd200ResponseResult (
-  shipmentId: Option[String] = None
+  shipmentId: Option[String] = None,
+  additionalFields: Option[Any] = None
 ) extends ApiModel
 

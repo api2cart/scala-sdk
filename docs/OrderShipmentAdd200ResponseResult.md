@@ -8,6 +8,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **shipmentId** | **String** |  |  [optional]
+**additionalFields** | **Any** |  |  [optional]
 
 
 

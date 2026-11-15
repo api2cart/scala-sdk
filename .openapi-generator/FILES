@@ -176,6 +176,7 @@ docs/ModelResponseOrderAbandonedList.md
 docs/ModelResponseOrderCount.md
 docs/ModelResponseOrderFinancialStatusList.md
 docs/ModelResponseOrderFulfillmentStatusList.md
+docs/ModelResponseOrderInvoiceList.md
 docs/ModelResponseOrderList.md
 docs/ModelResponseOrderPreestimateShippingList.md
 docs/ModelResponseOrderShipmentEventList.md
@@ -223,7 +224,11 @@ docs/OrderCalculateShippingRate.md
 docs/OrderCalculateSubtotal.md
 docs/OrderCalculateTax.md
 docs/OrderInfo200Response.md
+docs/OrderInvoice.md
 docs/OrderInvoiceAdd.md
+docs/OrderInvoiceComment.md
+docs/OrderInvoiceItem.md
+docs/OrderInvoiceTotals.md
 docs/OrderItem.md
 docs/OrderItemOption.md
 docs/OrderPaymentMethod.md
@@ -412,6 +417,7 @@ docs/ResponseOrderAbandonedListResult.md
 docs/ResponseOrderCountResult.md
 docs/ResponseOrderFinancialStatusListResult.md
 docs/ResponseOrderFulfillmentStatusListResult.md
+docs/ResponseOrderInvoiceListResult.md
 docs/ResponseOrderListResult.md
 docs/ResponseOrderPreestimateShippingListResult.md
 docs/ResponseOrderShipmentEventListResult.md
@@ -662,6 +668,7 @@ src/main/scala/org/openapitools/client/model/ModelResponseOrderAbandonedList.sca
 src/main/scala/org/openapitools/client/model/ModelResponseOrderCount.scala
 src/main/scala/org/openapitools/client/model/ModelResponseOrderFinancialStatusList.scala
 src/main/scala/org/openapitools/client/model/ModelResponseOrderFulfillmentStatusList.scala
+src/main/scala/org/openapitools/client/model/ModelResponseOrderInvoiceList.scala
 src/main/scala/org/openapitools/client/model/ModelResponseOrderList.scala
 src/main/scala/org/openapitools/client/model/ModelResponseOrderPreestimateShippingList.scala
 src/main/scala/org/openapitools/client/model/ModelResponseOrderShipmentEventList.scala
@@ -709,7 +716,11 @@ src/main/scala/org/openapitools/client/model/OrderCalculateShippingRate.scala
 src/main/scala/org/openapitools/client/model/OrderCalculateSubtotal.scala
 src/main/scala/org/openapitools/client/model/OrderCalculateTax.scala
 src/main/scala/org/openapitools/client/model/OrderInfo200Response.scala
+src/main/scala/org/openapitools/client/model/OrderInvoice.scala
 src/main/scala/org/openapitools/client/model/OrderInvoiceAdd.scala
+src/main/scala/org/openapitools/client/model/OrderInvoiceComment.scala
+src/main/scala/org/openapitools/client/model/OrderInvoiceItem.scala
+src/main/scala/org/openapitools/client/model/OrderInvoiceTotals.scala
 src/main/scala/org/openapitools/client/model/OrderItem.scala
 src/main/scala/org/openapitools/client/model/OrderItemOption.scala
 src/main/scala/org/openapitools/client/model/OrderPaymentMethod.scala
@@ -897,6 +908,7 @@ src/main/scala/org/openapitools/client/model/ResponseOrderAbandonedListResult.sc
 src/main/scala/org/openapitools/client/model/ResponseOrderCountResult.scala
 src/main/scala/org/openapitools/client/model/ResponseOrderFinancialStatusListResult.scala
 src/main/scala/org/openapitools/client/model/ResponseOrderFulfillmentStatusListResult.scala
+src/main/scala/org/openapitools/client/model/ResponseOrderInvoiceListResult.scala
 src/main/scala/org/openapitools/client/model/ResponseOrderListResult.scala
 src/main/scala/org/openapitools/client/model/ResponseOrderPreestimateShippingListResult.scala
 src/main/scala/org/openapitools/client/model/ResponseOrderShipmentEventListResult.scala
