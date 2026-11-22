@@ -599,7 +599,7 @@ object Example extends App {
 
     val scapiShortCode: String = zs5ksm25 // String | Salesforce Commerce Short Code
 
-    val scapiScopes: String = sfcc.catalogs,sfcc.orders,sfcc.products // String | Salesforce Commerce API Scopes
+    val scapiScopes: String = sfcc.catalogs,sfcc.sites,sfcc.orders,sfcc.products // String | Salesforce Commerce API Scopes
 
     val idempotencyKey: String = 098f6bcd4621d373cade4e832627b4f6 // String | A unique identifier associated with a specific request. Repeated requests with the same <strong>idempotency_key</strong> return a cached response without re-executing the business logic. <strong>Please note that the cache lifetime is 15 minutes.</strong>
     

@@ -244,6 +244,8 @@ case class ProductAdd (
   productionPartnerIds: Option[String] = None,
   /* String containing the JSON representation of the supplied data */
   marketplaceItemProperties: Option[String] = None,
+  /* The ID of the economic operator (the manufacturer, importer or another party responsible for the product in the EU) to link to the offer: the `id` field of an item in additional_fields.economic_operators, which the cart.info method returns when called with api_version 1.1 or higher and additional_fields in params. If omitted, the first economic operator with the VALID status is linked, in the order the store returns them, so pass the ID explicitly when there are several economic operators. If there is none, the offer is created without an economic operator and the response contains a warning. If the passed economic operator does not have the VALID status, it is linked anyway and the response contains a warning. */
+  economicOperatorId: Option[String] = None,
   /* Is cache clear required */
   clearCache: Option[Boolean] = None,
   /* Specifies the number of product's reviews */

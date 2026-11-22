@@ -226,6 +226,7 @@ docs/OrderCalculateTax.md
 docs/OrderInfo200Response.md
 docs/OrderInvoice.md
 docs/OrderInvoiceAdd.md
+docs/OrderInvoiceAddItemsInner.md
 docs/OrderInvoiceComment.md
 docs/OrderInvoiceItem.md
 docs/OrderInvoiceTotals.md
@@ -718,6 +719,7 @@ src/main/scala/org/openapitools/client/model/OrderCalculateTax.scala
 src/main/scala/org/openapitools/client/model/OrderInfo200Response.scala
 src/main/scala/org/openapitools/client/model/OrderInvoice.scala
 src/main/scala/org/openapitools/client/model/OrderInvoiceAdd.scala
+src/main/scala/org/openapitools/client/model/OrderInvoiceAddItemsInner.scala
 src/main/scala/org/openapitools/client/model/OrderInvoiceComment.scala
 src/main/scala/org/openapitools/client/model/OrderInvoiceItem.scala
 src/main/scala/org/openapitools/client/model/OrderInvoiceTotals.scala

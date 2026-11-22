@@ -15,14 +15,24 @@ import java.math.BigDecimal
 import org.openapitools.client.core.ApiModel
 
 case class OrderInvoiceAdd (
-  /* Defines the order the document is uploaded for */
+  /* Defines the order to invoice */
   orderId: Option[String] = None,
-  /* Defines the shipment of the order the document is for. Required when the order was shipped in several shipments */
-  shipmentId: Option[String] = None,
   /* Defines the store of the order. The store of the order is taken when not specified */
   storeId: Option[String] = None,
+  /* Defines the items of the order to invoice and their quantities. Everything not invoiced yet is invoiced when not specified */
+  items: Option[Seq[OrderInvoiceAddItemsInner]] = None,
+  /* Defines the comment of the invoice */
+  comment: Option[String] = None,
+  /* Send the invoice to the customer by email */
+  sendNotifications: Option[Boolean] = None,
+  /* Defines whether the invoice captures the payment online, through the payment method, when the method supports it. The payment is captured offline when false */
+  isOnline: Option[Boolean] = None,
+  /* Defines the order status that creates the invoice. Only a status that creates an invoice is accepted. The status of an accepted payment is taken when not specified */
+  orderStatus: Option[String] = None,
+  /* Defines the shipment of the order the document is for. Required when the order was shipped in several shipments */
+  shipmentId: Option[String] = None,
   /* Defines the number of the invoice or credit note as printed on the document */
-  number: String,
+  number: Option[String] = None,
   /* Defines whether the document is an invoice or a credit note for a refund or return */
   documentType: Option[String] = None,
   /* Defines the refund or return transaction the credit note is issued for. Required when document_type is credit_note */
