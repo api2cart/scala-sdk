@@ -152,7 +152,7 @@ object Example extends App {
 
     val modifiedTo: String = 2100-08-29 13:45:52 // String | Retrieve entities to their modification date
 
-    val reportRequestId: String = 105245017661 // String | Report request id
+    val reportRequestId: String = 019bbcbc-1a21-77c9-9de6-0726d1379c91fff // String | Report request id
 
     val disableReportCache: Boolean = false // Boolean | Disable report cache for current request
     
@@ -383,7 +383,7 @@ object Example extends App {
 
     val exclude: String = id,order_id // String | Important! Parameter deprecated, use response_fields instead. Set this parameter in order to choose which entity fields you want to ignore. Works only if parameter `params` equal force_all
 
-    val reportRequestId: String = 105245017661 // String | Report request id
+    val reportRequestId: String = 019bbcbc-1a21-77c9-9de6-0726d1379c91fff // String | Report request id
 
     val disableReportCache: Boolean = false // Boolean | Disable report cache for current request
     

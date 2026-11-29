@@ -1035,7 +1035,7 @@ object Example extends App {
 
     val exclude: String = false // String | Important! Parameter deprecated, use response_fields instead. Set this parameter in order to choose which entity fields you want to ignore. Works only if parameter `params` equal force_all
 
-    val reportRequestId: String = 105245017661 // String | Report request id
+    val reportRequestId: String = 019bbcbc-1a21-77c9-9de6-0726d1379c91fff // String | Report request id
 
     val disableReportCache: Boolean = false // Boolean | Disable report cache for current request
 
@@ -1193,7 +1193,7 @@ object Example extends App {
 
     val findWhere: String = name // String | Counts products that are searched specified by field
 
-    val reportRequestId: String = 105245017661 // String | Report request id
+    val reportRequestId: String = 019bbcbc-1a21-77c9-9de6-0726d1379c91fff // String | Report request id
 
     val returnGlobal: Boolean = false // Boolean | Determines the type of products to be returned. If set to 'true', only global products will be returned; if set to 'false', only local products will be returned.
 
@@ -2114,7 +2114,7 @@ object Example extends App {
 
     val exclude: String = false // String | Important! Parameter deprecated, use response_fields instead. Set this parameter in order to choose which entity fields you want to ignore. Works only if parameter `params` equal force_all
 
-    val reportRequestId: String = 105245017661 // String | Report request id
+    val reportRequestId: String = 019bbcbc-1a21-77c9-9de6-0726d1379c91fff // String | Report request id
 
     val disableReportCache: Boolean = false // Boolean | Disable report cache for current request
 
@@ -2280,7 +2280,7 @@ object Example extends App {
 
     val sortDirection: String = asc // String | Set sorting direction
 
-    val reportRequestId: String = 105245017661 // String | Report request id
+    val reportRequestId: String = 019bbcbc-1a21-77c9-9de6-0726d1379c91fff // String | Report request id
 
     val disableCache: Boolean = false // Boolean | Disable cache for current request
 
