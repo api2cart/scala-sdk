@@ -284,6 +284,7 @@ docs/Product.md
 docs/ProductAdd.md
 docs/ProductAdd200Response.md
 docs/ProductAdd200ResponseResult.md
+docs/ProductAddAdvancedPricesInner.md
 docs/ProductAddBatch.md
 docs/ProductAddBatchPayloadInner.md
 docs/ProductAddBatchPayloadInnerAdvancedPricesInner.md
@@ -777,6 +778,7 @@ src/main/scala/org/openapitools/client/model/Product.scala
 src/main/scala/org/openapitools/client/model/ProductAdd.scala
 src/main/scala/org/openapitools/client/model/ProductAdd200Response.scala
 src/main/scala/org/openapitools/client/model/ProductAdd200ResponseResult.scala
+src/main/scala/org/openapitools/client/model/ProductAddAdvancedPricesInner.scala
 src/main/scala/org/openapitools/client/model/ProductAddBatch.scala
 src/main/scala/org/openapitools/client/model/ProductAddBatchPayloadInner.scala
 src/main/scala/org/openapitools/client/model/ProductAddBatchPayloadInnerAdvancedPricesInner.scala

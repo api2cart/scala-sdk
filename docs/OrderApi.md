@@ -1064,7 +1064,7 @@ object Example extends App {
 
     val fulfillmentStatus: String = fulfilled // String | Create order with fulfillment status
 
-    val returnStatus: String = RETURNED // String | Retrieves orders specified by return status
+    val returnStatus: String = returned // String | Retrieves orders specified by return status
 
     val fulfillmentChannel: String = local // String | Retrieves order with a fulfillment channel
 

@@ -30,6 +30,7 @@ case class ProductVariantUpdateBatchPayloadInner (
   specialPrice: Option[BigDecimal] = None,
   costPrice: Option[BigDecimal] = None,
   retailPrice: Option[BigDecimal] = None,
+  oldPrice: Option[BigDecimal] = None,
   /* If an empty array is passed, all entries will be deleted when the 'nested_items_update_behaviour' parameter is set to 'replace'. */
   advancedPrices: Option[Seq[ProductUpdateBatchPayloadInnerAdvancedPricesInner]] = None,
   quantity: Option[BigDecimal] = None,

@@ -59,6 +59,8 @@ case class ProductVariantAdd (
   spriceExpire: Option[String] = None,
   /* Defines product's tier prices */
   tierPrices: Option[Seq[ProductAddTierPricesInner]] = None,
+  /* Defines product's advanced prices */
+  advancedPrices: Option[Seq[ProductAddAdvancedPricesInner]] = None,
   /* Unit for the price per unit. Must be in allowed list */
   measureUnit: Option[String] = None,
   /* Defines new product's unit price */
@@ -75,6 +77,10 @@ case class ProductVariantAdd (
   backorderStatus: Option[String] = None,
   /* Defines inventory tracking for product variant */
   manageStock: Option[Boolean] = None,
+  /* The minimum quantity an order must contain, to be eligible to purchase this product. */
+  minOrderQuantity: Option[BigDecimal] = None,
+  /* The maximum quantity an order can contain when purchasing the product. */
+  maxOrderQuantity: Option[BigDecimal] = None,
   /* Specify the quantity threshold below which the product is considered low in stock */
   lowStockThreshold: Option[BigDecimal] = None,
   /* Weight */

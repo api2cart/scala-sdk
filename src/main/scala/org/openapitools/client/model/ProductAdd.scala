@@ -70,6 +70,8 @@ case class ProductAdd (
   fixedCostShippingPrice: Option[BigDecimal] = None,
   /* Defines product's tier prices */
   tierPrices: Option[Seq[ProductAddTierPricesInner]] = None,
+  /* Defines product's advanced prices */
+  advancedPrices: Option[Seq[ProductAddAdvancedPricesInner]] = None,
   /* Defines product's group prices */
   groupPrices: Option[Seq[ProductAddGroupPricesInner]] = None,
   /* Defines buy it now value */
@@ -265,6 +267,14 @@ case class ProductAdd (
   manufacturerIds: Option[String] = None,
   /* A comma-separated list of responsible person IDs. Retrieve the IDs from the cart.info method. */
   responsiblePersonIds: Option[String] = None,
+  /* Who the manufacturer of the product is under the EU General Product Safety Regulation (GPSR): <code>seller</code> - the shop itself, <code>economic_operator</code> - the economic operator passed in manufacturer_ids. When manufacturer_ids is passed without this parameter, economic_operator is set. */
+  gpsrManufacturerType: Option[String] = None,
+  /* Who the EU responsible person for the product is under the EU General Product Safety Regulation (GPSR): <code>seller</code> - the shop itself, only for a shop with its legal address in the EU, <code>economic_operator</code> - the economic operator passed in responsible_person_ids. When responsible_person_ids is passed without this parameter, economic_operator is set. */
+  gpsrResponsiblePersonType: Option[String] = None,
+  /* The serial number, batch number or lot identifier that traces the product under the EU General Product Safety Regulation (GPSR), up to 255 characters. */
+  gpsrSerialNumber: Option[String] = None,
+  /* Safety warnings and safety information of the product under the EU General Product Safety Regulation (GPSR), shown to buyers on the product page, up to 102,400 characters. */
+  gpsrSafetyWarnings: Option[String] = None,
   /* A unique identifier associated with a specific request. Repeated requests with the same <strong>idempotency_key</strong> return a cached response without re-executing the business logic. <strong>Please note that the cache lifetime is 15 minutes.</strong> */
   idempotencyKey: Option[String] = None
 ) extends ApiModel
