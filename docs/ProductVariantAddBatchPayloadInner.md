@@ -34,6 +34,8 @@ Name | Type | Description | Notes
 **warehouseId** | **String** |  |  [optional]
 **quantity** | **BigDecimal** |  |  [optional]
 **manageStock** | **Boolean** |  |  [optional]
+**minOrderQuantity** | **Int** |  |  [optional]
+**maxOrderQuantity** | **Int** |  |  [optional]
 **inStock** | **Boolean** |  |  [optional]
 **storeId** | **String** |  |  [optional]
 **langId** | **String** |  |  [optional]

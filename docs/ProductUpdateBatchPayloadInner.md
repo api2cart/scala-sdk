@@ -42,6 +42,8 @@ Name | Type | Description | Notes
 **dimensionsUnit** | **String** |  |  [optional]
 **weightUnit** | **String** |  |  [optional]
 **manageStock** | **Boolean** |  |  [optional]
+**minOrderQuantity** | **Int** |  |  [optional]
+**maxOrderQuantity** | **Int** |  |  [optional]
 **inStock** | **Boolean** |  |  [optional]
 **backorderStatus** | **String** |  |  [optional]
 **isFreeShipping** | **Boolean** |  |  [optional]

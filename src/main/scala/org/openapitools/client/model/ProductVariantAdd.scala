@@ -49,7 +49,7 @@ case class ProductVariantAdd (
   oldPrice: Option[BigDecimal] = None,
   /* Defines new product's cost price */
   costPrice: Option[BigDecimal] = None,
-  /* Specifies variant's model that has to be added */
+  /* Defines new product's variant special price */
   specialPrice: Option[BigDecimal] = None,
   /* Defines the date of special price creation */
   spriceCreate: Option[String] = None,

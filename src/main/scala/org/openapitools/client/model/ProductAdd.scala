@@ -60,7 +60,7 @@ case class ProductAdd (
   langId: Option[String] = None,
   /* Defines product's old price */
   oldPrice: Option[BigDecimal] = None,
-  /* Defines product's model that has to be added */
+  /* Defines product's special price that has to be added */
   specialPrice: Option[BigDecimal] = None,
   /* This parameter is deprecated. Please use the <strong>old_price</strong> parameter instead. */
   wholesalePrice: Option[BigDecimal] = None,
@@ -260,8 +260,7 @@ case class ProductAdd (
   shopSectionId: Option[Int] = None,
   /* Add Return Policy Id */
   returnPolicyId: Option[Int] = None,
-  personalizationDetails: Option[ProductAddPersonalizationDetails] = None,
-  /* Defines personalization questions for the listing as an array of question objects. Each question object supports the following fields: question_id (integer, nullable), question_text (string, 1-45 chars), instructions (string, nullable), question_type (string), required (boolean), max_allowed_characters (integer, nullable), max_allowed_files (integer, nullable), options (array, nullable). Cannot be used together with <strong>personalization_details</strong>. */
+  /* Defines personalization questions for the listing as an array of question objects. Each question object supports the following fields: question_id (integer, nullable), question_text (string, 1-45 chars), instructions (string, 1-120 chars, nullable), question_type (string), required (boolean), max_allowed_characters (integer, nullable), max_allowed_files (integer, nullable), options (array, nullable), add_on_price (number, nullable). add_on_price is the price the buyer pays for the answer, in the shop currency, within the limits Etsy sets for it; Etsy accepts it on optional text_input questions only and rounds it to the decimal places of the shop currency. question_id is the ID of a question the listing has: Etsy changes it when the question changes. product.add does not use question_id and returns an error when it is not a positive integer. In product.update a question without question_id, or with a question_id the listing no longer has, is matched with the question of the listing that has the same question_text and question_type, when the listing and the request each have only one such question, and otherwise with a question of the listing that has the same values in all the fields but question_id and add_on_price; a matched question passed without add_on_price keeps its price, and add_on_price null removes the price. An empty array in product.update turns off the personalization of the listing. */
   personalizationQuestions: Option[Seq[ProductAddPersonalizationQuestionsInner]] = None,
   /* A comma-separated list of manufacturer IDs. Retrieve the IDs from the cart.info method. */
   manufacturerIds: Option[String] = None,

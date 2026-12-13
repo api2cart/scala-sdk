@@ -43,6 +43,8 @@ case class ProductVariantAddBatchPayloadInner (
   warehouseId: Option[String] = None,
   quantity: Option[BigDecimal] = None,
   manageStock: Option[Boolean] = None,
+  minOrderQuantity: Option[Int] = None,
+  maxOrderQuantity: Option[Int] = None,
   inStock: Option[Boolean] = None,
   storeId: Option[String] = None,
   langId: Option[String] = None,

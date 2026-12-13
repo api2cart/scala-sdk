@@ -71,6 +71,10 @@ case class ProductVariantUpdate (
   increaseQuantity: Option[BigDecimal] = None,
   /* Defines the decrement changes in product quantity. Effective only when manage_stock is true. */
   reduceQuantity: Option[BigDecimal] = None,
+  /* The minimum quantity an order must contain, to be eligible to purchase this product. */
+  minOrderQuantity: Option[BigDecimal] = None,
+  /* The maximum quantity an order can contain when purchasing the product. */
+  maxOrderQuantity: Option[BigDecimal] = None,
   /* Indicates whether prices include tax. */
   pricesIncTax: Option[Boolean] = None,
   /* Defines new product's variant price */

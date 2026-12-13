@@ -53,6 +53,8 @@ case class ProductVariantUpdateBatchPayloadInner (
   isVirtual: Option[Boolean] = None,
   downloadable: Option[Boolean] = None,
   manageStock: Option[Boolean] = None,
+  minOrderQuantity: Option[Int] = None,
+  maxOrderQuantity: Option[Int] = None,
   isFreeShipping: Option[Boolean] = None,
   seoUrl: Option[String] = None,
   metaTitle: Option[String] = None,

@@ -33,6 +33,8 @@ Name | Type | Description | Notes
 **bestOffer** | **BigDecimal** |  |  [optional]
 **quantity** | **BigDecimal** |  |  [optional]
 **manageStock** | **Boolean** |  |  [optional]
+**minOrderQuantity** | **Int** |  |  [optional]
+**maxOrderQuantity** | **Int** |  |  [optional]
 **productType** | **String** |  |  [optional]
 **marketplaceItemProperties** | **Any** |  |  [optional]
 **specifics** | **Any** |  |  [optional]

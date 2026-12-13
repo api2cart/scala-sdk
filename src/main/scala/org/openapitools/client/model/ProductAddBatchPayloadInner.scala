@@ -41,6 +41,8 @@ case class ProductAddBatchPayloadInner (
   bestOffer: Option[BigDecimal] = None,
   quantity: Option[BigDecimal] = None,
   manageStock: Option[Boolean] = None,
+  minOrderQuantity: Option[Int] = None,
+  maxOrderQuantity: Option[Int] = None,
   productType: Option[String] = None,
   marketplaceItemProperties: Option[Any] = None,
   specifics: Option[Any] = None,

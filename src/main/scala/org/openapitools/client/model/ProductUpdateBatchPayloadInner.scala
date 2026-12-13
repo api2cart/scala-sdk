@@ -51,6 +51,8 @@ case class ProductUpdateBatchPayloadInner (
   dimensionsUnit: Option[String] = None,
   weightUnit: Option[String] = None,
   manageStock: Option[Boolean] = None,
+  minOrderQuantity: Option[Int] = None,
+  maxOrderQuantity: Option[Int] = None,
   inStock: Option[Boolean] = None,
   backorderStatus: Option[String] = None,
   isFreeShipping: Option[Boolean] = None,

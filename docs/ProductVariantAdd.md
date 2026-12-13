@@ -24,7 +24,7 @@ Name | Type | Description | Notes
 **price** | **BigDecimal** | Defines new product&#39;s variant price |  [optional]
 **oldPrice** | **BigDecimal** | Defines product&#39;s old price |  [optional]
 **costPrice** | **BigDecimal** | Defines new product&#39;s cost price |  [optional]
-**specialPrice** | **BigDecimal** | Specifies variant&#39;s model that has to be added |  [optional]
+**specialPrice** | **BigDecimal** | Defines new product&#39;s variant special price |  [optional]
 **spriceCreate** | **String** | Defines the date of special price creation |  [optional]
 **spriceModified** | **String** | Defines the date of special price modification |  [optional]
 **spriceExpire** | **String** | Defines the term of special price offer duration |  [optional]

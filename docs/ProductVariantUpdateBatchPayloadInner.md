@@ -44,6 +44,8 @@ Name | Type | Description | Notes
 **isVirtual** | **Boolean** |  |  [optional]
 **downloadable** | **Boolean** |  |  [optional]
 **manageStock** | **Boolean** |  |  [optional]
+**minOrderQuantity** | **Int** |  |  [optional]
+**maxOrderQuantity** | **Int** |  |  [optional]
 **isFreeShipping** | **Boolean** |  |  [optional]
 **seoUrl** | **String** |  |  [optional]
 **metaTitle** | **String** |  |  [optional]
