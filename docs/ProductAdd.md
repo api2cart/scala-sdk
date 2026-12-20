@@ -29,7 +29,7 @@ Name | Type | Description | Notes
 **storesIds** | **String** | Assign product to the stores that is specified by comma-separated stores&#39; id |  [optional]
 **langId** | **String** | Language id |  [optional]
 **oldPrice** | **BigDecimal** | Defines product&#39;s old price |  [optional]
-**specialPrice** | **BigDecimal** | Defines product&#39;s special price that has to be added |  [optional]
+**specialPrice** | **BigDecimal** | Defines product&#39;s special price that has to be added.&lt;br/&gt;On Squarespace, 0 and a value that rounds to 0 at the precision of the store currency are skipped with a warning |  [optional]
 **wholesalePrice** | **BigDecimal** | This parameter is deprecated. Please use the &lt;strong&gt;old_price&lt;/strong&gt; parameter instead. |  [optional]
 **costPrice** | **BigDecimal** | Defines new product&#39;s cost price |  [optional]
 **fixedCostShippingPrice** | **BigDecimal** | Specifies product&#39;s fixed cost shipping price |  [optional]

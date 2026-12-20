@@ -20,6 +20,8 @@ Method | HTTP request | Description
 [**orderInfoWithHttpInfo**](OrderApi.md#orderInfoWithHttpInfo) | **GET** /order.info.json | order.info
 [**orderInvoiceAdd**](OrderApi.md#orderInvoiceAdd) | **POST** /order.invoice.add.json | order.invoice.add
 [**orderInvoiceAddWithHttpInfo**](OrderApi.md#orderInvoiceAddWithHttpInfo) | **POST** /order.invoice.add.json | order.invoice.add
+[**orderInvoiceDelete**](OrderApi.md#orderInvoiceDelete) | **DELETE** /order.invoice.delete.json | order.invoice.delete
+[**orderInvoiceDeleteWithHttpInfo**](OrderApi.md#orderInvoiceDeleteWithHttpInfo) | **DELETE** /order.invoice.delete.json | order.invoice.delete
 [**orderInvoiceList**](OrderApi.md#orderInvoiceList) | **GET** /order.invoice.list.json | order.invoice.list
 [**orderInvoiceListWithHttpInfo**](OrderApi.md#orderInvoiceListWithHttpInfo) | **GET** /order.invoice.list.json | order.invoice.list
 [**orderList**](OrderApi.md#orderList) | **GET** /order.list.json | order.list
@@ -871,6 +873,98 @@ ApiRequest[[**AttributeAdd200Response**](AttributeAdd200Response.md)]
 ### HTTP request headers
 
 - **Content-Type**: application/json
+- **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | successful operation |  -  |
+
+
+## orderInvoiceDelete
+
+> orderInvoiceDelete(orderInvoiceDeleteRequest): ApiRequest[AttributeValueDelete200Response]
+
+order.invoice.delete
+
+Delete an invoice of the order, the one order.invoice.list gives. Only what the store itself allows to delete is deleted: what the method deletes on a platform and when the store refuses it are given in the description of the method for that platform.
+
+### Example
+
+```scala
+// Import classes:
+import 
+import org.openapitools.client.core._
+import org.openapitools.client.core.CollectionFormats._
+import org.openapitools.client.core.ApiKeyLocations._
+
+import akka.actor.ActorSystem
+import scala.concurrent.Future
+import scala.util.{Failure, Success}
+
+object Example extends App {
+    
+    implicit val system: ActorSystem = ActorSystem()
+    import system.dispatcher
+    
+    // Configure API key authorization: StoreKeyAuth
+    implicit val StoreKeyAuth: ApiKeyValue = ApiKeyValue("YOUR API KEY")
+
+    // Configure API key authorization: ApiKeyAuth
+    implicit val ApiKeyAuth: ApiKeyValue = ApiKeyValue("YOUR API KEY")
+
+    val apiInvoker = ApiInvoker()
+    val apiInstance = OrderApi("https://api.api2cart.local.com/v1.1")
+    val id: String = 10 // String | Defines the invoice to delete, specified by the id order.invoice.list gives
+
+    val orderId: String = 25 // String | Defines the order of the invoice
+
+    val storeId: String = 1 // String | Defines the store of the invoice. When not specified, the invoice is deleted whatever store it belongs to
+    
+    val request = apiInstance.orderInvoiceDelete(id, orderId, storeId)
+    val response = apiInvoker.execute(request)
+
+    response.onComplete {
+        case Success(ApiResponse(code, content, headers)) =>
+            System.out.println(s"Status code: $code}")
+            System.out.println(s"Response headers: ${headers.mkString(", ")}")
+            System.out.println(s"Response body: $content")
+        
+        case Failure(error @ ApiError(code, message, responseContent, cause, headers)) =>
+            System.err.println("Exception when calling OrderApi#orderInvoiceDelete")
+            System.err.println(s"Status code: $code}")
+            System.err.println(s"Reason: $responseContent")
+            System.err.println(s"Response headers: ${headers.mkString(", ")}")
+            error.printStackTrace();
+
+        case Failure(exception) => 
+            System.err.println("Exception when calling OrderApi#orderInvoiceDelete")
+            exception.printStackTrace();
+    }
+}
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **String**| Defines the invoice to delete, specified by the id order.invoice.list gives |
+ **orderId** | **String**| Defines the order of the invoice |
+ **storeId** | **String**| Defines the store of the invoice. When not specified, the invoice is deleted whatever store it belongs to | [optional]
+
+### Return type
+
+ApiRequest[[**AttributeValueDelete200Response**](AttributeValueDelete200Response.md)]
+
+
+### Authorization
+
+[StoreKeyAuth](../README.md#StoreKeyAuth), [ApiKeyAuth](../README.md#ApiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
 - **Accept**: application/json
 
 ### HTTP response details

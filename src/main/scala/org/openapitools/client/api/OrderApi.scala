@@ -304,6 +304,30 @@ class OrderApi(baseUrl: String) {
       
 
   /**
+   * Delete an invoice of the order, the one order.invoice.list gives. Only what the store itself allows to delete is deleted: what the method deletes on a platform and when the store refuses it are given in the description of the method for that platform.
+   * 
+   * Expected answers:
+   *   code 200 : AttributeValueDelete200Response (successful operation)
+   * 
+   * Available security schemes:
+   *   StoreKeyAuth (apiKey)
+   *   ApiKeyAuth (apiKey)
+   * 
+   * @param id Defines the invoice to delete, specified by the id order.invoice.list gives
+   * @param orderId Defines the order of the invoice
+   * @param storeId Defines the store of the invoice. When not specified, the invoice is deleted whatever store it belongs to
+   */
+  def orderInvoiceDelete(id: String, orderId: String, storeId: Option[String] = None)(implicit apiKey: ApiKeyValue, apiKey: ApiKeyValue): ApiRequest[AttributeValueDelete200Response] =
+    ApiRequest[AttributeValueDelete200Response](ApiMethods.DELETE, baseUrl, "/order.invoice.delete.json", "application/json")
+      .withApiKey(apiKey, "x-store-key", HEADER)
+      .withApiKey(apiKey, "x-api-key", HEADER)
+      .withQueryParam("id", id)
+      .withQueryParam("order_id", orderId)
+      .withQueryParam("store_id", storeId)
+      .withSuccessResponse[AttributeValueDelete200Response](200)
+      
+
+  /**
    * Get list of invoices the store issued for orders. Only the invoices of one store are returned, also when filtered by order_ids or ids: the store given in store_id, or the default store when store_id is not given.
    * 
    * Expected answers:

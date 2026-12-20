@@ -60,7 +60,7 @@ case class ProductAdd (
   langId: Option[String] = None,
   /* Defines product's old price */
   oldPrice: Option[BigDecimal] = None,
-  /* Defines product's special price that has to be added */
+  /* Defines product's special price that has to be added.<br/>On Squarespace, 0 and a value that rounds to 0 at the precision of the store currency are skipped with a warning */
   specialPrice: Option[BigDecimal] = None,
   /* This parameter is deprecated. Please use the <strong>old_price</strong> parameter instead. */
   wholesalePrice: Option[BigDecimal] = None,

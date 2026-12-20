@@ -79,7 +79,7 @@ case class ProductVariantUpdate (
   pricesIncTax: Option[Boolean] = None,
   /* Defines new product's variant price */
   price: Option[BigDecimal] = None,
-  /* Defines new product's variant special price */
+  /* Defines new product's variant special price.<br/>On Squarespace, 0 sets a sale price of 0 on a variant that is on sale and is skipped with a warning on a variant that is not on sale; null removes the special price */
   specialPrice: Option[BigDecimal] = None,
   /* Defines new product's retail price */
   retailPrice: Option[BigDecimal] = None,

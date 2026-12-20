@@ -198,6 +198,8 @@ case class AccountCartAdd (
   shopifyAccessToken: Option[String] = None,
   /* Shopify Client ID */
   shopifyClientId: Option[String] = None,
+  /* Shopify refresh token of an expiring offline access token. API2Cart renews the token pair itself, so the pair must not be used or refreshed elsewhere once it is passed. When the app receives a new pair, pass it with account.config.update */
+  shopifyRefreshToken: Option[String] = None,
   /* Shopify API Key */
   shopifyApiKey: Option[String] = None,
   /* Shopify API Password */
